@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRTG Monitoring Kvíz</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+
+.question{
+    background:#334155;
+    padding:18px;
+    margin-bottom:25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.result{
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.correct{
+    color:#22c55e;
+}
+
+.wrong{
+    color:#ef4444;
+}
+
+.feedback{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>PRTG Monitoring Kvíz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. Mire használható a PRTG?</h3>
+
+<label><input type="radio" name="q1" value="a">
+Hálózat- és rendszerfelügyeletre</label><br>
+
+<label><input type="radio" name="q1" value="b">
+Operációs rendszer telepítésére</label><br>
+
+<label><input type="radio" name="q1" value="c">
+Virtuális gépek klónozására</label>
+</div>
+
+<div class="question">
+<h3>2. Mi a PRTG egyik előnye?</h3>
+
+<label><input type="radio" name="q2" value="a">
+Automatikus hálózatfelderítés</label><br>
+
+<label><input type="radio" name="q2" value="b">
+Kizárólag Linux rendszeren működik</label><br>
+
+<label><input type="radio" name="q2" value="c">
+Nem támogat SNMP-t</label>
+</div>
+
+<div class="question">
+<h3>3. Milyen rendszereken kényelmes különösen a PRTG használata?</h3>
+
+<label><input type="radio" name="q3" value="a">
+Windows</label><br>
+
+<label><input type="radio" name="q3" value="b">
+MS-DOS</label><br>
+
+<label><input type="radio" name="q3" value="c">
+Novell NetWare</label>
+</div>
+
+<div class="question">
+<h3>4. Mennyi szenzorig használható ingyenesen a PRTG?</h3>
+
+<label><input type="radio" name="q4" value="a">
+100</label><br>
+
+<label><input type="radio" name="q4" value="b">
+10</label><br>
+
+<label><input type="radio" name="q4" value="c">
+1000</label>
+</div>
+
+<div class="question">
+<h3>5. Mire jó az Auto Discovery?</h3>
+
+<label><input type="radio" name="q5" value="a">
+Automatikusan felderíti a hálózati eszközöket</label><br>
+
+<label><input type="radio" name="q5" value="b">
+Automatikusan frissíti a BIOS-t</label><br>
+
+<label><input type="radio" name="q5" value="c">
+Törli a hibás szenzorokat</label>
+</div>
+
+<div class="question">
+<h3>6. Mit kell megadni az Auto Discovery során?</h3>
+
+<label><input type="radio" name="q6" value="a">
+Hálózati címtartományt</label><br>
+
+<label><input type="radio" name="q6" value="b">
+MAC-address táblát</label><br>
+
+<label><input type="radio" name="q6" value="c">
+DNS zónafájlt</label>
+</div>
+
+<div class="question">
+<h3>7. Mire használható az SNMP a PRTG-ben?</h3>
+
+<label><input type="radio" name="q7" value="a">
+Eszközállapotok és forgalmi adatok lekérdezésére</label><br>
+
+<label><input type="radio" name="q7" value="b">
+Windows telepítés automatizálására</label><br>
+
+<label><input type="radio" name="q7" value="c">
+Felhasználói jelszavak mentésére</label>
+</div>
+
+<div class="question">
+<h3>8. Mit figyelhetünk SNMP segítségével?</h3>
+
+<label><input type="radio" name="q8" value="a">
+CPU és portterhelést</label><br>
+
+<label><input type="radio" name="q8" value="b">
+Monitor felbontását</label><br>
+
+<label><input type="radio" name="q8" value="c">
+Egér érzékenységét</label>
+</div>
+
+<div class="question">
+<h3>9. Mit csinál a Ping szenzor?</h3>
+
+<label><input type="radio" name="q9" value="a">
+Elérhetőséget és válaszidőt mér</label><br>
+
+<label><input type="radio" name="q9" value="b">
+Hálózati csomagokat titkosít</label><br>
+
+<label><input type="radio" name="q9" value="c">
+CPU órajelet növel</label>
+</div>
+
+<div class="question">
+<h3>10. Mit kell beállítani Cisco eszközön az SNMP működéséhez?</h3>
+
+<label><input type="radio" name="q10" value="a">
+snmp-server community public RO</label><br>
+
+<label><input type="radio" name="q10" value="b">
+enable secret public</label><br>
+
+<label><input type="radio" name="q10" value="c">
+service password-encryption</label>
+</div>
+
+<div class="question">
+<h3>11. Mit jelent az RO az SNMP parancsban?</h3>
+
+<label><input type="radio" name="q11" value="a">
+Read Only</label><br>
+
+<label><input type="radio" name="q11" value="b">
+Remote Output</label><br>
+
+<label><input type="radio" name="q11" value="c">
+Routing Option</label>
+</div>
+
+<div class="question">
+<h3>12. Mit lehet hozzáadni a PRTG-ben egy eszközhöz?</h3>
+
+<label><input type="radio" name="q12" value="a">
+Szenzorokat</label><br>
+
+<label><input type="radio" name="q12" value="b">
+Új operációs rendszert</label><br>
+
+<label><input type="radio" name="q12" value="c">
+BIOS firmware-t</label>
+</div>
+
+<div class="question">
+<h3>13. Mire használható az SNMP Traffic szenzor?</h3>
+
+<label><input type="radio" name="q13" value="a">
+Hálózati forgalom mérésére</label><br>
+
+<label><input type="radio" name="q13" value="b">
+Processzor tuningra</label><br>
+
+<label><input type="radio" name="q13" value="c">
+Windows aktiválásra</label>
+</div>
+
+<div class="question">
+<h3>14. Mire használható az SNMP System Uptime szenzor?</h3>
+
+<label><input type="radio" name="q14" value="a">
+A rendszer működési idejének figyelésére</label><br>
+
+<label><input type="radio" name="q14" value="b">
+A lemezterület formázására</label><br>
+
+<label><input type="radio" name="q14" value="c">
+IP-cím kiosztásra</label>
+</div>
+
+<div class="question">
+<h3>15. Mi történhet, ha kihúznak egy uplinket?</h3>
+
+<label><input type="radio" name="q15" value="a">
+A PRTG riasztást küldhet</label><br>
+
+<label><input type="radio" name="q15" value="b">
+A switch automatikusan kikapcsol</label><br>
+
+<label><input type="radio" name="q15" value="c">
+Az összes VLAN törlődik</label>
+</div>
+
+<div class="question">
+<h3>16. Mire jó a dashboard a PRTG-ben?</h3>
+
+<label><input type="radio" name="q16" value="a">
+Grafikonok és állapotok megjelenítésére</label><br>
+
+<label><input type="radio" name="q16" value="b">
+Windows licencelésre</label><br>
+
+<label><input type="radio" name="q16" value="c">
+Switch konfiguráció mentésére</label>
+</div>
+
+<div class="question">
+<h3>17. Mit jelent, ha egy szenzor piros állapotú?</h3>
+
+<label><input type="radio" name="q17" value="a">
+Hiba vagy kritikus probléma történt</label><br>
+
+<label><input type="radio" name="q17" value="b">
+A rendszer új frissítést talált</label><br>
+
+<label><input type="radio" name="q17" value="c">
+Az eszköz energiatakarékos módba lépett</label>
+</div>
+
+<div class="question">
+<h3>18. Mire használható a NetFlow a PRTG-ben?</h3>
+
+<label><input type="radio" name="q18" value="a">
+Hálózati forgalom elemzésére</label><br>
+
+<label><input type="radio" name="q18" value="b">
+Backup készítésére</label><br>
+
+<label><input type="radio" name="q18" value="c">
+Virtuális gépek migrálására</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Kvíz kiértékelése</button>
+
+<div class="result" id="result"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+const answers = {
+
+q1:{correct:"a",text:"Hálózat- és rendszerfelügyeletre"},
+q2:{correct:"a",text:"Automatikus hálózatfelderítés"},
+q3:{correct:"a",text:"Windows"},
+q4:{correct:"a",text:"100"},
+q5:{correct:"a",text:"Automatikusan felderíti a hálózati eszközöket"},
+q6:{correct:"a",text:"Hálózati címtartományt"},
+q7:{correct:"a",text:"Eszközállapotok és forgalmi adatok lekérdezésére"},
+q8:{correct:"a",text:"CPU és portterhelést"},
+q9:{correct:"a",text:"Elérhetőséget és válaszidőt mér"},
+q10:{correct:"a",text:"snmp-server community public RO"},
+q11:{correct:"a",text:"Read Only"},
+q12:{correct:"a",text:"Szenzorokat"},
+q13:{correct:"a",text:"Hálózati forgalom mérésére"},
+q14:{correct:"a",text:"A rendszer működési idejének figyelésére"},
+q15:{correct:"a",text:"A PRTG riasztást küldhet"},
+q16:{correct:"a",text:"Grafikonok és állapotok megjelenítésére"},
+q17:{correct:"a",text:"Hiba vagy kritikus probléma történt"},
+q18:{correct:"a",text:"Hálózati forgalom elemzésére"}
+
+};
+
+let score = 0;
+
+document.querySelectorAll(".feedback").forEach(el => el.remove());
+
+document.querySelectorAll(".question").forEach(q => {
+q.style.border = "none";
+});
+
+for(let q in answers){
+
+let selected = document.querySelector(`input[name="${q}"]:checked`);
+let firstInput = document.querySelector(`input[name="${q}"]`);
+
+if(!firstInput) continue;
+
+let questionDiv = firstInput.closest(".question");
+
+if(selected && selected.value === answers[q].correct){
+
+score++;
+
+questionDiv.style.border = "3px solid #22c55e";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#22c55e";
+feedback.innerHTML = "✔ Helyes válasz!";
+questionDiv.appendChild(feedback);
+
+}else{
+
+questionDiv.style.border = "3px solid #ef4444";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#ef4444";
+feedback.innerHTML = `✖ Helyes válasz: <b>${answers[q].text}</b>`;
+questionDiv.appendChild(feedback);
+
+}
+
+}
+
+const result = document.getElementById("result");
+
+result.innerHTML = `Eredmény: ${score} / 18`;
+
+if(score >= 15){
+
+result.className = "result correct";
+result.innerHTML += "<br>Kiváló! A dashboard zöldebb, mint egy marketinges PowerPoint.";
+
+}else if(score >= 9){
+
+result.className = "result";
+result.innerHTML += "<br>Nem rossz. A probe még nem kezdett el pánikolni.";
+
+}else{
+
+result.className = "result wrong";
+result.innerHTML += "<br>A monitoring rendszer szerint minden ég. Valószínűleg egy nyomtató miatt.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
